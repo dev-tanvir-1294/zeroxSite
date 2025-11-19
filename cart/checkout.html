@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | Zerox</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-pink-500 via-orange-400 to-yellow-300 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold">Zerox</a>
+      <nav class="hidden md:flex space-x-6 font-medium">
+        <a href="/" class="hover:text-yellow-100">Home</a>
+        <a href="/shop" class="hover:text-yellow-100">Shop</a>
+        <a href="/cart.html" class="hover:text-yellow-100">Cart</a>
+        <a href="/contact" class="hover:text-yellow-100">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Checkout Form -->
+  <section class="py-16 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-3xl font-bold mb-8 text-gray-800">Checkout</h1>
+
+      <form class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Billing Info -->
+        <div>
+          <h2 class="text-xl font-semibold mb-4">Billing Information</h2>
+          <div class="space-y-4">
+            <input type="text" placeholder="Full Name" class="w-full border border-gray-300 rounded px-4 py-2" required>
+            <input type="email" placeholder="Email Address" class="w-full border border-gray-300 rounded px-4 py-2" required>
+            <input type="text" placeholder="Phone Number" class="w-full border border-gray-300 rounded px-4 py-2" required>
+            <input type="text" placeholder="Street Address" class="w-full border border-gray-300 rounded px-4 py-2" required>
+            <input type="text" placeholder="City" class="w-full border border-gray-300 rounded px-4 py-2" required>
+            <input type="text" placeholder="Postal Code" class="w-full border border-gray-300 rounded px-4 py-2" required>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div>
+          <h2 class="text-xl font-semibold mb-4">Order Summary</h2>
+          <div class="bg-gray-50 p-6 rounded-lg shadow-sm space-y-4">
+            <div class="flex justify-between">
+              <span>Urban Sneakers</span>
+              <span>$59.99</span>
+            </div>
+            <div class="flex justify-between font-semibold border-t pt-4">
+              <span>Total</span>
+              <span>$59.99</span>
+            </div>
+          </div>
+
+          <!-- Payment Button -->
+          <button type="submit" class="mt-6 w-full bg-green-500 text-white py-3 rounded-full hover:bg-green-600 transition">
+            Place Order
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-100 text-gray-600 py-8 px-6">
+    <div class="max-w-7xl mx-auto text-center text-sm">
+      &copy; 2025 Zerox. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

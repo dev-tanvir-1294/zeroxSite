@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Sneakers | Zerox</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-pink-500 via-orange-400 to-yellow-300 text-white shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold">Zerox</a>
+      <nav class="hidden md:flex space-x-6 font-medium">
+        <a href="/" class="hover:text-yellow-100">Home</a>
+        <a href="/index/shop.html" class="hover:text-yellow-100">Shop</a>
+        <a href="/index/collection.html" class="hover:text-yellow-100">Collections</a>
+        <a href="/index/contact.html" class="hover:text-yellow-100">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Product Section -->
+  <section class="py-16 px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <!-- Product Image -->
+      <div>
+        <img src="/assets/men-collection/2/33.avif" alt="Urban Sneakers" class="rounded-lg shadow-md">
+      </div>
+
+      <!-- Product Details -->
+      <div>
+        <h1 class="text-3xl font-bold text-gray-800 mb-4">Urban Sneakers</h1>
+        <p class="text-lg text-gray-600 mb-6">Comfort meets style in every step. Designed for everyday wear with breathable materials and a sleek silhouette.</p>
+        <p class="text-2xl font-bold text-purple-600 mb-4">$59.99</p>
+
+        <!-- Add to Cart -->
+        <form class="space-y-4">
+          <div>
+            <label for="size" class="block font-medium mb-1">Size</label>
+            <select id="size" class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none">
+              <option>6</option>
+              <option>7</option>
+              <option>8</option>
+              <option>9</option>
+              <option>10</option>
+            </select>
+          </div>
+          <button type="submit" class="bg-purple-500 text-white px-6 py-2 rounded-full hover:bg-purple-600 transition">Add to Cart</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+
+<!--footer-->
+
+<footer class="bg-gray-900 text-gray-200 py-12 px-6">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8">
+
+    <!-- Brand & Address -->
+    <div>
+      <h3 class="text-xl font-bold text-white mb-4">Zerox</h3>
+      <p class="text-sm leading-relaxed">
+        123-Mirpur    <br>
+        Dhaka 1207, Bangladesh<br>
+        Phone: +8801765266394<br>
+        Email: support@Zerox.com
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/index/shop.html" class="hover:text-pink-400 transition">Shop</a></li>
+        <li><a href="/index/collection.html" class="hover:text-pink-400 transition">Collections</a></li>
+        <li><a href="index/about.html" class="hover:text-pink-400 transition">About Us</a></li>
+        <li><a href="index/contact.html" class="hover:text-pink-400 transition">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Care -->
+    <div>
+      <h4 class="text-lg font-semibold text-white mb-4">Customer Care</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="/faq" class="hover:text-pink-400 transition">FAQs</a></li>
+        <li><a href="/shipping" class="hover:text-pink-400 transition">Shipping & Returns</a></li>
+        <li><a href="/privacy" class="hover:text-pink-400 transition">Privacy Policy</a></li>
+        <li><a href="/terms" class="hover:text-pink-400 transition">Terms of Service</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div>
+      <h4 class="text-lg font-semibold text-white mb-4">Stay in the Loop</h4>
+      <p class="text-sm mb-4">Get exclusive offers & updates in your inbox.</p>
+      <form class="flex flex-col sm:flex-row gap-2">
+        <input type="email" placeholder="Your email" class="w-full px-4 py-2 rounded bg-gray-800 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-pink-500">
+        <button type="submit" class="bg-pink-500 hover:bg-pink-600 text-white px-4 py-2 rounded transition">Subscribe</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="mt-12 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+    &copy; 2025 Zerox. All rights reserved.
+  </div>
+</footer>
+
+
+
+
+</body>
+</html>
